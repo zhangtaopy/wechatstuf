@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="hook">
+      <UniqueIdentifier>{783fb9db-467b-4dd9-83f7-2a803fa93a0c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{d0af6dc2-02e6-48f3-8586-7ce752665984}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\detours">
+      <UniqueIdentifier>{9afa29f8-bd52-4bcf-bdf5-bbba9819dc33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\search_algorithm">
+      <UniqueIdentifier>{db2b72b7-c506-468f-9331-07c46de0c24c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\reply">
+      <UniqueIdentifier>{0308e3e4-7fc6-4310-8ebb-ade1dbccaf8e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="WechatHook.h">
+      <Filter>hook</Filter>
+    </ClInclude>
+    <ClInclude Include="PublicHook.h">
+      <Filter>hook</Filter>
+    </ClInclude>
+    <ClInclude Include="utils.h">
+      <Filter>hook</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\search_algorithm\search_algorithm.h">
+      <Filter>include\search_algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\detours4\detours.h">
+      <Filter>include\detours</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\detours4\detver.h">
+      <Filter>include\detours</Filter>
+    </ClInclude>
+    <ClInclude Include="pe_info_search.h">
+      <Filter>hook</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\reply\Reply.h">
+      <Filter>include\reply</Filter>
+    </ClInclude>
+    <ClInclude Include="errorcode.h">
+      <Filter>hook</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="WechatHook.cpp">
+      <Filter>hook</Filter>
+    </ClCompile>
+    <ClCompile Include="PublicHook.cpp">
+      <Filter>hook</Filter>
+    </ClCompile>
+    <ClCompile Include="utils.cpp">
+      <Filter>hook</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\search_algorithm\search_algorithm.cpp">
+      <Filter>include\search_algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\detours4\detours.cpp">
+      <Filter>include\detours</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\detours4\disasm.cpp">
+      <Filter>include\detours</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\detours4\image.cpp">
+      <Filter>include\detours</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\detours4\modules.cpp">
+      <Filter>include\detours</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

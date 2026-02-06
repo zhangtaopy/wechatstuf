@@ -1,0 +1,297 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{2e5c9829-57b3-4267-a755-0bf725510ef8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\asmjit">
+      <UniqueIdentifier>{f84f5858-07c5-4502-b712-b679fe633620}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\asmjit\helper">
+      <UniqueIdentifier>{fd1ba818-90a6-43a7-ba2b-7a2761fd79b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\asmjit\core">
+      <UniqueIdentifier>{2976f46c-e41b-48a3-a82d-678502f4ac38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\asmjit\core\base">
+      <UniqueIdentifier>{50e97ef1-08ac-4399-9722-f75309683245}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\asmjit\core\x86">
+      <UniqueIdentifier>{32e6f16a-a192-4794-9923-235427890313}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\inject">
+      <UniqueIdentifier>{f520f4a2-a9fb-4732-b60a-91dd6ec89048}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\inject\helper">
+      <UniqueIdentifier>{c2943963-619a-4aa0-bb86-2cc753e372c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\processop">
+      <UniqueIdentifier>{cf34e328-57c2-4c54-baee-65ee53cd4439}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\wow64ext">
+      <UniqueIdentifier>{841647c9-1fef-4afb-bd5c-122c4d329b97}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="wxexec.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\assembler.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\codegen.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\compiler.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\constpool.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\containers.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\context.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\cpuinfo.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\cputicks.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\error.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\globals.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\intutil.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\logger.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\operand.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\runtime.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\string.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\vmem.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\base\zone.cpp">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\x86\x86assembler.cpp">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\x86\x86compiler.cpp">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\x86\x86context.cpp">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\x86\x86cpuinfo.cpp">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\x86\x86inst.cpp">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\x86\x86operand.cpp">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\x86\x86operand_regs.cpp">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Core\x86\x86scheduler.cpp">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\inject\inject_method_factory.cpp">
+      <Filter>include\inject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Helper\AsmHelper32.cpp">
+      <Filter>include\asmjit\helper</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Helper\AsmHelper64.cpp">
+      <Filter>include\asmjit\helper</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\asmjit\Helper\LDasm.c">
+      <Filter>include\asmjit\helper</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\wow64ext\wow64ext.cpp">
+      <Filter>include\wow64ext</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="wechatinfo.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\assembler.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\codegen.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\compiler.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\constpool.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\containers.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\context_p.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\cpuinfo.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\cputicks.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\error.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\globals.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\intutil.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\lock.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\logger.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\operand.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\runtime.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\string.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\vectypes.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\vmem.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\base\zone.h">
+      <Filter>include\asmjit\core\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\x86\x86assembler.h">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\x86\x86compiler.h">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\x86\x86context_p.h">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\x86\x86cpuinfo.h">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\x86\x86inst.h">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\x86\x86operand.h">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Core\x86\x86scheduler_p.h">
+      <Filter>include\asmjit\core\x86</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\helper\memoryhelper.h">
+      <Filter>include\inject\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\helper\memoryinjecthelper.h">
+      <Filter>include\inject\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\helper\pehelper.h">
+      <Filter>include\inject\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\helper\processhelper.h">
+      <Filter>include\inject\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\helper\shellcodemaker.h">
+      <Filter>include\inject\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\apc.hpp">
+      <Filter>include\inject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\entrypoint.hpp">
+      <Filter>include\inject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\inject_method_base.h">
+      <Filter>include\inject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\inject_method_factory.h">
+      <Filter>include\inject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\inject_method_normal.h">
+      <Filter>include\inject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\memorythreadx64.hpp">
+      <Filter>include\inject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\inject\remotethread.hpp">
+      <Filter>include\inject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Helper\AsmFactory.h">
+      <Filter>include\asmjit\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Helper\AsmHelper32.h">
+      <Filter>include\asmjit\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Helper\AsmHelper64.h">
+      <Filter>include\asmjit\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Helper\AsmStack.hpp">
+      <Filter>include\asmjit\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Helper\AsmVariant.hpp">
+      <Filter>include\asmjit\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Helper\IAsmHelper.h">
+      <Filter>include\asmjit\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\asmjit\Helper\LDasm.h">
+      <Filter>include\asmjit\helper</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\processop_wrapper\ProcessOp.h">
+      <Filter>include\processop</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\processop_wrapper\ProcessOpWow64.h">
+      <Filter>include\processop</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\processop_wrapper\ProcessOpWrapper.h">
+      <Filter>include\processop</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\wow64ext\internal.h">
+      <Filter>include\wow64ext</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\wow64ext\wow64ext.h">
+      <Filter>include\wow64ext</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
