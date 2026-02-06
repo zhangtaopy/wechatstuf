@@ -119,7 +119,7 @@ PBYTE WechatHook::SearchForHookAddress(HMODULE hModule, ErrorCode& err)
         }
 
         PBYTE pLeaRcxAddr = vecReferences[0] - 7;
-        if (pLeaRcxAddr[0] != 0x48 || pLeaRcxAddr[1] != 0x8D, pLeaRcxAddr[2] != 0x0D)
+        if (pLeaRcxAddr[0] != 0x48 || pLeaRcxAddr[1] != 0x8D || pLeaRcxAddr[2] != 0x0D)
             break;
 
         DWORD dwOffset = *(DWORD*)(pLeaRcxAddr + 3);
